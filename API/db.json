@@ -1,0 +1,105 @@
+{
+  "users": [
+    {
+      "name": "saleem",
+      "email": "saleem@gmail.com",
+      "password": "123456",
+      "balance": 50000,
+      "createdAt": "2026-06-15T11:47:40.387Z",
+      "id": "hoBUTF3Trag",
+      "role": "user"
+    },
+    {
+      "name": "System Administrator",
+      "email": "admin@apextrust.com",
+      "password": "admin123",
+      "role": "admin",
+      "balance": 0,
+      "createdAt": "2026-06-15T12:00:00.000Z",
+      "id": "admin-account"
+    },
+    {
+      "name": "kamini",
+      "email": "kamini@gmail.com",
+      "password": "123456",
+      "balance": 19877,
+      "createdAt": "2026-06-15T12:02:48.647Z",
+      "id": "BTgc5AX_jWk"
+    }
+  ],
+  "transactions": [
+    {
+      "userId": null,
+      "senderId": "EWt3OniEmck",
+      "senderName": "Ajay",
+      "senderEmail": "ajay@gmail.com",
+      "receiverId": "hoBUTF3Trag",
+      "receiverName": "s",
+      "receiverEmail": "saleem@gmail.com",
+      "type": "transfer",
+      "amount": 10000,
+      "description": "Gift",
+      "date": "2026-06-15T11:52:43.047Z",
+      "id": "xTkm03VPvwg"
+    },
+    {
+      "userId": "BTgc5AX_jWk",
+      "type": "withdraw",
+      "amount": 10000,
+      "description": "Cashout",
+      "date": "2026-06-15T12:03:48.292Z",
+      "id": "268VOE8B7P4"
+    },
+    {
+      "userId": null,
+      "type": "withdraw",
+      "amount": 10000,
+      "description": "jjj",
+      "date": "2026-06-15T12:07:02.831Z",
+      "id": "bQvBU0dIdCw"
+    },
+    {
+      "userId": "BTgc5AX_jWk",
+      "senderId": "BTgc5AX_jWk",
+      "senderName": "kamini",
+      "senderEmail": "kamini@gmail.com",
+      "receiverId": "EWt3OniEmck",
+      "receiverName": "Ajay",
+      "receiverEmail": "ajay@gmail.com",
+      "type": "transfer",
+      "amount": 10000,
+      "description": "hello",
+      "date": "2026-06-15T12:07:58.352Z",
+      "id": "8FsjHvCoJcc"
+    },
+    {
+      "userId": "BTgc5AX_jWk",
+      "senderId": "BTgc5AX_jWk",
+      "senderName": "kamini",
+      "senderEmail": "kamini@gmail.com",
+      "receiverId": "hoBUTF3Trag",
+      "receiverName": "s",
+      "receiverEmail": "saleem@gmail.com",
+      "type": "transfer",
+      "amount": 123,
+      "description": "ff",
+      "date": "2026-06-15T12:10:11.239Z",
+      "id": "yIiCx6S1tVY"
+    },
+    {
+      "userId": "hoBUTF3Trag",
+      "senderId": "hoBUTF3Trag",
+      "senderName": "s",
+      "senderEmail": "saleem@gmail.com",
+      "receiverId": "EWt3OniEmck",
+      "receiverName": "Ajay",
+      "receiverEmail": "ajay@gmail.com",
+      "type": "transfer",
+      "amount": 12345,
+      "description": "hgg",
+      "date": "2026-06-15T12:16:08.978Z",
+      "id": "myTL1BmSbyI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
